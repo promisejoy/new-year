@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year, My Love Israel Prospect Chiamaka</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #0a0a2a, #1a1a3a, #2d0b3d);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin-bottom: 10px;
+            color: #ff7ee6;
+            text-shadow: 0 0 15px rgba(255, 126, 230, 0.7);
+            animation: glow 2s infinite alternate;
+        }
+        
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #ffcc00;
+        }
+        
+        .heart {
+            color: #ff4757;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+        }
+        
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+        }
+        
+        .love-letter {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .message {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .signature {
+            text-align: right;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #ffcc00;
+            margin-top: 30px;
+        }
+        
+        .photo-section {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .photo-frame {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 8px solid #ff7ee6;
+            box-shadow: 0 0 30px rgba(255, 126, 230, 0.5);
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: white;
+        }
+        
+        .new-year-countdown {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 20px;
+            width: 100%;
+        }
+        
+        .countdown-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #ffcc00;
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .countdown-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .countdown-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff7ee6;
+            background: rgba(0, 0, 0, 0.5);
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            margin-bottom: 5px;
+        }
+        
+        .countdown-label {
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+        
+        .wishes {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border-top: 2px solid #ff7ee6;
+        }
+        
+        .wishes h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #ffcc00;
+        }
+        
+        .wish-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .wish-item {
+            background: rgba(255, 126, 230, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            width: 200px;
+            transition: transform 0.3s;
+        }
+        
+        .wish-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 126, 230, 0.2);
+        }
+        
+        .wish-item i {
+            font-size: 2rem;
+            color: #ff7ee6;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+            color: #aaa;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Flower styles */
+        .flower {
+            position: absolute;
+            z-index: 1;
+            font-size: 24px;
+            opacity: 0.7;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+        
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+        
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 15px rgba(255, 126, 230, 0.7);
+            }
+            to {
+                text-shadow: 0 0 25px rgba(255, 126, 230, 0.9), 0 0 35px rgba(255, 126, 230, 0.6);
+            }
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .main-content {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .photo-frame {
+                width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Flowers will be generated by JavaScript -->
+    
+    <div class="container">
+        <header>
+            <h1>Happy New Year, My Love <span class="heart">❤️</span></h1>
+            <h2>Israel Prospect Chiamaka</h2>
+            <p>Though we're apart this New Year, my love for you grows stronger with each passing day</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="love-letter">
+                <div class="message">
+                    <p>My Sweet Friend,</p>
+                    <br>
+                    <p>As the clock strikes midnight and a new year begins, my heart is filled with thoughts of you. Though distance keeps us apart, nothing can diminish the love I feel for you.</p>
+                    <br>
+                    <p>This New Year, I wish for you all the joy, success, and happiness that you truly deserve. May every dream you have blossom into reality, and may each day bring you closer to your goals.</p>
+                    <br>
+                    <p>I miss your smile, your laughter, and the way your eyes light up when you're excited. I promise that no matter how many miles separate us, my love will always find its way to you.</p>
+                    <br>
+                    <p>Here's to a year filled with new beginnings, shared dreams, and the hope that we'll meet again.</p>
+                </div>
+                <div class="signature">
+                    Forever Yours <span class="heart">❤️</span>
+                </div>
+            </div>
+            
+            <div class="photo-section">
+                <div class="photo-frame">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                
+                <div class="new-year-countdown">
+                    <div class="countdown-title">Celebrating New Year 2026 Together in Spirit</div>
+                    <div class="countdown">
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="days">0</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="hours">0</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="minutes">0</div>
+                            <div class="countdown-label">Minutes</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div class="countdown-number" id="seconds">0</div>
+                            <div class="countdown-label">Seconds</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="wishes">
+            <h3>My New Year Wishes for You</h3>
+            <p>May this new year bring you everything you've been hoping for and more</p>
+            
+            <div class="wish-list">
+                <div class="wish-item">
+                    <i class="fas fa-star"></i>
+                    <h4>Success</h4>
+                    <p>May you achieve all your goals</p>
+                </div>
+                <div class="wish-item">
+                    <i class="fas fa-heart"></i>
+                    <h4>Love</h4>
+                    <p>May your heart be always full</p>
+                </div>
+                <div class="wish-item">
+                    <i class="fas fa-laugh-beam"></i>
+                    <h4>Happiness</h4>
+                    <p>May joy follow you everywhere</p>
+                </div>
+                <div class="wish-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Protection</h4>
+                    <p>May you be safe always</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Created with <span class="heart">❤️</span> for Israel Prospect Chiamaka | A Digital Gift for New Year 2026</p>
+            <p>Distance means so little when someone means so much</p>
+        </footer>
+    </div>
+
+    <script>
+        // Create falling flowers
+        function createFlower() {
+            const flower = document.createElement('div');
+            flower.classList.add('flower');
+            
+            // Random flower types
+            const flowers = ['🌸', '🌹', '💐', '🌺', '🌷', '🥀', '🌻', '🌼'];
+            const randomFlower = flowers[Math.floor(Math.random() * flowers.length)];
+            
+            flower.innerHTML = randomFlower;
+            
+            // Random position
+            const startPositionX = Math.random() * window.innerWidth;
+            
+            // Random size
+            const size = Math.random() * 30 + 20;
+            flower.style.fontSize = `${size}px`;
+            
+            // Random fall duration
+            const fallDuration = Math.random() * 10 + 10;
+            
+            // Random animation delay
+            const delay = Math.random() * 5;
+            
+            // Set initial position and animation
+            flower.style.left = `${startPositionX}px`;
+            flower.style.top = `-50px`;
+            flower.style.animationDuration = `${fallDuration}s`;
+            flower.style.animationDelay = `${delay}s`;
+            
+            // Random color tint for some flowers
+            if (Math.random() > 0.7) {
+                const colors = ['#ff7ee6', '#ffcc00', '#6a11cb', '#2575fc'];
+                const randomColor = colors[Math.floor(Math.random() * colors.length)];
+                flower.style.color = randomColor;
+            }
+            
+            document.body.appendChild(flower);
+            
+            // Remove flower after animation completes
+            setTimeout(() => {
+                flower.remove();
+            }, (fallDuration + delay) * 1000);
+        }
+        
+        // Create multiple flowers
+        function createFlowers() {
+            // Create more flowers for a "heavily falling" effect
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    createFlower();
+                }, i * 200);
+            }
+            
+            // Keep creating flowers continuously
+            setInterval(() => {
+                createFlower();
+            }, 300);
+        }
+        
+        // New Year countdown (for next New Year)
+        function updateCountdown() {
+            const now = new Date();
+            const currentYear = now.getFullYear();
+            const nextYear = currentYear + 1;
+            const newYearDate = new Date(`January 1, ${nextYear} 00:00:00`);
+            
+            const diff = newYearDate - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Initialize everything when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            createFlowers();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            
+            // Add some interactivity
+            const heartElements = document.querySelectorAll('.heart');
+            heartElements.forEach(heart => {
+                heart.addEventListener('click', function() {
+                    this.style.color = '#ff0000';
+                    this.style.transform = 'scale(1.5)';
+                    setTimeout(() => {
+                        this.style.color = '';
+                        this.style.transform = '';
+                    }, 300);
+                });
+            });
+            
+            // Create a special message when clicking on the title
+            const title = document.querySelector('h1');
+            title.addEventListener('click', function() {
+                alert("Israel Prospect Chiamaka, you are always in my heart! Happy New Year, my love! ❤️");
+            });
+        });
+        
+        // Adjust flower creation on resize
+        window.addEventListener('resize', () => {
+            // Remove existing flowers
+            const flowers = document.querySelectorAll('.flower');
+            flowers.forEach(flower => flower.remove());
+        });
+    </script>
+</body>
+</html>
